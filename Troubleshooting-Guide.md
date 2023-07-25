@@ -17,7 +17,7 @@ fatal: not a git repository (or any of the parent directories): .git
 Error: The process '/bin/bash' failed with exit code 128
 ```
 
-The fix I've found is to uninstall and then reinstall brew. In order to do this, remove the need to type a password by running
+The fix I've found is to uninstall and then reinstall brew. In order to do this, remove the need to type a password when trying to sudo by running
 ```
 sudo visudo
 ```
