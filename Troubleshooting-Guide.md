@@ -1,0 +1,21 @@
+# Troubleshooting
+This is not the most robust solution in the world and issues are likely to arise. Here are some common ones with my own observations, although I acknowledge my solutions may be incomplete or wrong. Please feel free to add or edit them.
+
+I have found the test runners to be quite reliable if run on a clean machine. These issues mostly arise when you have to re-run the same workflow on the same machine.
+
+```
+==> Fetching bastionzero/homebrew-tap...
+fatal: not a git repository (or any of the parent directories): .git
+Error: The process '/bin/bash' failed with exit code 128
+```
+
+The only way I've found around this is to uninstall and then reinstall brew
+In order to do this, remove the need to type a password by running
+```
+sudo visudo
+```
+and changing the line to: `%admin  ALL=(ALL) NOPASSWD:ALL`
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/uninstall.sh)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
