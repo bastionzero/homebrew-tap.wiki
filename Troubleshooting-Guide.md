@@ -2,7 +2,7 @@
 This is not the most robust solution in the world and issues are likely to arise. Here are some common ones with my own observations, although I acknowledge my solutions may be incomplete or wrong. Please feel free to add or edit them.
 
 I have found the test runners to be quite reliable if run on a clean machine. These issues mostly arise when you have to re-run the same workflow on the same machine.
-
+## fatal: not a git repository (or any of the parent directories): .git
 ```
 ==> Fetching bastionzero/homebrew-tap...
 fatal: not a git repository (or any of the parent directories): .git
